@@ -1,0 +1,34 @@
+\documentclass[12pt,a4paper]{article}
+\begin{document}
+\begin{table}[ht]
+\begin{center}
+\caption{All statistics are based on contigs of size $\geq$ 500 bp, unless otherwise noted (e.g., "\# contigs ($\geq$ 0 bp)" and "Total length ($\geq$ 0 bp)" include all contigs).}
+\begin{tabular}{|l*{4}{|r}|}
+\hline
+Assembly & SPAdes & MEGAHIT & Velvet & SKESA \\ \hline
+\# contigs ($\geq$ 0 bp) & 56 & 41 & 92 & 23 \\ \hline
+\# contigs ($\geq$ 1000 bp) & 31 & 25 & 26 & 18 \\ \hline
+\# contigs ($\geq$ 5000 bp) & 22 & 21 & 19 & 16 \\ \hline
+\# contigs ($\geq$ 10000 bp) & 20 & 19 & 17 & 15 \\ \hline
+\# contigs ($\geq$ 25000 bp) & 19 & 18 & 16 & 14 \\ \hline
+\# contigs ($\geq$ 50000 bp) & 15 & 14 & 12 & 10 \\ \hline
+Total length ($\geq$ 0 bp) & 2807316 & {\bf 2809650} & 2808402 & 2800912 \\ \hline
+Total length ($\geq$ 1000 bp) & 2801977 & {\bf 2803573} & 2797476 & 2797094 \\ \hline
+Total length ($\geq$ 5000 bp) & 2778235 & {\bf 2793183} & 2782488 & 2791911 \\ \hline
+Total length ($\geq$ 10000 bp) & 2765642 & 2778765 & 2770549 & {\bf 2785592} \\ \hline
+Total length ($\geq$ 25000 bp) & 2753474 & 2766469 & 2758569 & {\bf 2773521} \\ \hline
+Total length ($\geq$ 50000 bp) & 2627005 & 2634500 & 2627222 & {\bf 2642046} \\ \hline
+\# contigs & 32 & 27 & 28 & 22 \\ \hline
+Largest contig & 378148 & 509934 & 509008 & {\bf 511246} \\ \hline
+Total length & 2802823 & {\bf 2805222} & 2799036 & 2800462 \\ \hline
+GC (\%) & 54.28 & 54.28 & 54.29 & 54.28 \\ \hline
+N50 & 194849 & 295054 & 295395 & {\bf 378053} \\ \hline
+N90 & 58778 & 59009 & 59693 & {\bf 108763} \\ \hline
+auN & 218550.7 & 266040.4 & 298891.9 & {\bf 330002.2} \\ \hline
+L50 & 5 & {\bf 4} & {\bf 4} & {\bf 4} \\ \hline
+L90 & 14 & 13 & 11 & {\bf 9} \\ \hline
+\# N's per 100 kbp & {\bf 0.00} & {\bf 0.00} & 51.48 & {\bf 0.00} \\ \hline
+\end{tabular}
+\end{center}
+\end{table}
+\end{document}

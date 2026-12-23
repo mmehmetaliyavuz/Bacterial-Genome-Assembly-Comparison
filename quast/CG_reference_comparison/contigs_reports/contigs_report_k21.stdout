@@ -1,0 +1,294 @@
+Aligning contigs to reference...
+	Aligning contigs to the reference
+Filtering alignments...
+Parsing coords...
+Loading reference...
+	Loaded [NZ_CP017995.1]
+	Total Regions: 1
+	Total Region Length: 2843369
+Analyzing contigs...
+CONTIG: NODE_1_length_269101_cov_51.418578 (269101bp)
+Best alignment score: 268966.4 (LEN: 269101, IDY: 99.95), Total number of alignments: 1
+		One align captures most of this contig: 494605 763722 | 269101 1 | 269118 269101 | 99.95 | NZ_CP017995.1 NODE_1_length_269101_cov_51.418578
+
+CONTIG: NODE_2_length_194451_cov_47.585584 (194451bp)
+Best alignment score: 194353.8 (LEN: 194451, IDY: 99.95), Total number of alignments: 1
+		One align captures most of this contig: 1016230 1210692 | 1 194451 | 194463 194451 | 99.95 | NZ_CP017995.1 NODE_2_length_194451_cov_47.585584
+
+CONTIG: NODE_3_length_178063_cov_47.464284 (178063bp)
+Best alignment score: 177974.0 (LEN: 178063, IDY: 99.95), Total number of alignments: 1
+		One align captures most of this contig: 1605547 1783669 | 1 178063 | 178123 178063 | 99.95 | NZ_CP017995.1 NODE_3_length_178063_cov_47.464284
+
+CONTIG: NODE_4_length_160764_cov_50.851309 (160764bp)
+Best alignment score: 160764.0 (LEN: 160764, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2013674 2174437 | 1 160764 | 160764 160764 | 100.0 | NZ_CP017995.1 NODE_4_length_160764_cov_50.851309
+
+CONTIG: NODE_5_length_128706_cov_49.245001 (128706bp)
+Best alignment score: 128706.0 (LEN: 128706, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 1783747 1912452 | 1 128706 | 128706 128706 | 100.0 | NZ_CP017995.1 NODE_5_length_128706_cov_49.245001
+
+CONTIG: NODE_6_length_123113_cov_51.526314 (123113bp)
+Best alignment score: 123067.4 (LEN: 123092, IDY: 99.98), Total number of alignments: 1
+		One align captures most of this contig: 2518472 2641563 | 123113 22 | 123092 123092 | 99.98 | NZ_CP017995.1 NODE_6_length_123113_cov_51.526314
+
+CONTIG: NODE_7_length_118678_cov_46.740900 (118678bp)
+Best alignment score: 118666.1 (LEN: 118678, IDY: 99.99), Total number of alignments: 1
+		One align captures most of this contig: 1316494 1435171 | 1 118678 | 118678 118678 | 99.99 | NZ_CP017995.1 NODE_7_length_118678_cov_46.740900
+
+CONTIG: NODE_8_length_104872_cov_49.527024 (104872bp)
+Best alignment score: 104840.5 (LEN: 104872, IDY: 99.97), Total number of alignments: 1
+		One align captures most of this contig: 910112 1014996 | 104872 1 | 104885 104872 | 99.97 | NZ_CP017995.1 NODE_8_length_104872_cov_49.527024
+
+CONTIG: NODE_9_length_102128_cov_46.378289 (102128bp)
+Best alignment score: 102036.1 (LEN: 102128, IDY: 99.91), Total number of alignments: 1
+		One align captures most of this contig: 1501240 1603453 | 102128 1 | 102214 102128 | 99.91 | NZ_CP017995.1 NODE_9_length_102128_cov_46.378289
+
+CONTIG: NODE_10_length_101247_cov_51.356717 (101247bp)
+Best alignment score: 101247.0 (LEN: 101247, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 769282 870528 | 101247 1 | 101247 101247 | 100.0 | NZ_CP017995.1 NODE_10_length_101247_cov_51.356717
+
+CONTIG: NODE_11_length_99869_cov_45.540141 (99869bp)
+Best alignment score: 99869.0 (LEN: 99869, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 1211087 1310955 | 1 99869 | 99869 99869 | 100.0 | NZ_CP017995.1 NODE_11_length_99869_cov_45.540141
+
+CONTIG: NODE_12_length_85429_cov_51.480388 (85429bp)
+Best alignment score: 85429.0 (LEN: 85429, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 82017 167445 | 1 85429 | 85429 85429 | 100.0 | NZ_CP017995.1 NODE_12_length_85429_cov_51.480388
+
+CONTIG: NODE_13_length_85026_cov_50.547544 (85026bp)
+Best alignment score: 85026.0 (LEN: 85026, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 167610 252635 | 85026 1 | 85026 85026 | 100.0 | NZ_CP017995.1 NODE_13_length_85026_cov_50.547544
+
+CONTIG: NODE_14_length_74793_cov_50.769687 (74793bp)
+Best alignment score: 74755.6 (LEN: 74793, IDY: 99.95), Total number of alignments: 1
+		One align captures most of this contig: 345071 419899 | 74793 1 | 74829 74793 | 99.95 | NZ_CP017995.1 NODE_14_length_74793_cov_50.769687
+
+CONTIG: NODE_15_length_68708_cov_53.016946 (68708bp)
+Best alignment score: 68701.1 (LEN: 68708, IDY: 99.99), Total number of alignments: 1
+		One align captures most of this contig: 2263257 2331964 | 1 68708 | 68708 68708 | 99.99 | NZ_CP017995.1 NODE_15_length_68708_cov_53.016946
+
+CONTIG: NODE_16_length_63345_cov_51.363117 (63345bp)
+Best alignment score: 63345.0 (LEN: 63345, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2405838 2469182 | 1 63345 | 63345 63345 | 100.0 | NZ_CP017995.1 NODE_16_length_63345_cov_51.363117
+
+CONTIG: NODE_17_length_61711_cov_53.114038 (61711bp)
+Best alignment score: 38144.0 (LEN: 38144, IDY: 100.00), Total number of alignments: 2
+			Looking for the best set of alignments (out of 2 total alignments)
+			The best set is below. Score: 61711.0, number of alignments: 2, unaligned bases: 0
+		This contig is misassembled.
+			Real Alignment 1: 2805226 2843369 | 1 38144 | 38144 38144 | 100.0 | NZ_CP017995.1 NODE_17_length_61711_cov_53.114038
+			  Not a misassembly [linear representation of circular genome] between these two alignments
+			Real Alignment 2: 1 23567 | 38145 61711 | 23567 23567 | 100.0 | NZ_CP017995.1 NODE_17_length_61711_cov_53.114038
+
+CONTIG: NODE_18_length_58974_cov_51.855224 (58974bp)
+Best alignment score: 58974.0 (LEN: 58974, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2346809 2405782 | 1 58974 | 58974 58974 | 100.0 | NZ_CP017995.1 NODE_18_length_58974_cov_51.855224
+
+CONTIG: NODE_19_length_58211_cov_53.126620 (58211bp)
+Best alignment score: 58176.1 (LEN: 58211, IDY: 99.94), Total number of alignments: 1
+		One align captures most of this contig: 2182531 2240742 | 58211 1 | 58212 58211 | 99.94 | NZ_CP017995.1 NODE_19_length_58211_cov_53.126620
+
+CONTIG: NODE_20_length_54941_cov_48.044082 (54941bp)
+Best alignment score: 54941.0 (LEN: 54941, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 1940354 1995294 | 1 54941 | 54941 54941 | 100.0 | NZ_CP017995.1 NODE_20_length_54941_cov_48.044082
+
+CONTIG: NODE_21_length_52022_cov_52.844618 (52022bp)
+Best alignment score: 51964.8 (LEN: 52022, IDY: 99.89), Total number of alignments: 1
+		One align captures most of this contig: 24168 76231 | 52022 1 | 52064 52022 | 99.89 | NZ_CP017995.1 NODE_21_length_52022_cov_52.844618
+
+CONTIG: NODE_22_length_49253_cov_50.996364 (49253bp)
+Best alignment score: 49238.2 (LEN: 49253, IDY: 99.97), Total number of alignments: 1
+		One align captures most of this contig: 2469240 2518492 | 49253 1 | 49253 49253 | 99.97 | NZ_CP017995.1 NODE_22_length_49253_cov_50.996364
+
+CONTIG: NODE_23_length_49221_cov_50.376301 (49221bp)
+Best alignment score: 49211.2 (LEN: 49221, IDY: 99.98), Total number of alignments: 1
+		One align captures most of this contig: 260484 309715 | 49221 1 | 49232 49221 | 99.98 | NZ_CP017995.1 NODE_23_length_49221_cov_50.376301
+
+CONTIG: NODE_24_length_46315_cov_52.050071 (46315bp)
+Best alignment score: 46315.0 (LEN: 46315, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2718192 2764506 | 1 46315 | 46315 46315 | 100.0 | NZ_CP017995.1 NODE_24_length_46315_cov_52.050071
+
+CONTIG: NODE_25_length_40488_cov_50.927200 (40488bp)
+Best alignment score: 40488.0 (LEN: 40488, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 426802 467289 | 1 40488 | 40488 40488 | 100.0 | NZ_CP017995.1 NODE_25_length_40488_cov_50.927200
+
+CONTIG: NODE_26_length_38234_cov_50.390914 (38234bp)
+Best alignment score: 38194.1 (LEN: 38217, IDY: 99.94), Total number of alignments: 1
+		One align captures most of this contig: 2641559 2679775 | 38217 1 | 38217 38217 | 99.94 | NZ_CP017995.1 NODE_26_length_38234_cov_50.390914
+
+CONTIG: NODE_27_length_36811_cov_45.681462 (36811bp)
+Best alignment score: 36811.0 (LEN: 36811, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 1436780 1473590 | 36811 1 | 36811 36811 | 100.0 | NZ_CP017995.1 NODE_27_length_36811_cov_45.681462
+
+CONTIG: NODE_28_length_35368_cov_49.466999 (35368bp)
+Best alignment score: 35350.3 (LEN: 35368, IDY: 99.95), Total number of alignments: 1
+		One align captures most of this contig: 309722 345089 | 35368 1 | 35368 35368 | 99.95 | NZ_CP017995.1 NODE_28_length_35368_cov_49.466999
+
+CONTIG: NODE_29_length_30313_cov_48.504060 (30313bp)
+Best alignment score: 30313.0 (LEN: 30313, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 878995 909307 | 30313 1 | 30313 30313 | 100.0 | NZ_CP017995.1 NODE_29_length_30313_cov_48.504060
+
+CONTIG: NODE_30_length_27500_cov_53.345427 (27500bp)
+Best alignment score: 27489.0 (LEN: 27500, IDY: 99.96), Total number of alignments: 1
+		One align captures most of this contig: 2690708 2718208 | 1 27500 | 27501 27500 | 99.96 | NZ_CP017995.1 NODE_30_length_27500_cov_53.345427
+
+CONTIG: NODE_31_length_26461_cov_50.825038 (26461bp)
+Best alignment score: 26445.1 (LEN: 26461, IDY: 99.94), Total number of alignments: 1
+		One align captures most of this contig: 1913525 1939985 | 1 26461 | 26461 26461 | 99.94 | NZ_CP017995.1 NODE_31_length_26461_cov_50.825038
+
+CONTIG: NODE_32_length_26152_cov_51.205618 (26152bp)
+Best alignment score: 26152.0 (LEN: 26152, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 467576 493727 | 1 26152 | 26152 26152 | 100.0 | NZ_CP017995.1 NODE_32_length_26152_cov_51.205618
+
+CONTIG: NODE_33_length_25195_cov_45.896282 (25195bp)
+Best alignment score: 25192.5 (LEN: 25195, IDY: 99.99), Total number of alignments: 1
+		One align captures most of this contig: 1474395 1499589 | 1 25195 | 25195 25195 | 99.99 | NZ_CP017995.1 NODE_33_length_25195_cov_45.896282
+
+CONTIG: NODE_34_length_19353_cov_53.109404 (19353bp)
+Best alignment score: 19353.0 (LEN: 19353, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2785778 2805130 | 1 19353 | 19353 19353 | 100.0 | NZ_CP017995.1 NODE_34_length_19353_cov_53.109404
+
+CONTIG: NODE_35_length_13252_cov_53.811277 (13252bp)
+Best alignment score: 11549.0 (LEN: 11549, IDY: 100.00), Total number of alignments: 2
+			Looking for the best set of alignments (out of 2 total alignments)
+			The best set is below. Score: 13002.0, number of alignments: 2, unaligned bases: 0
+		This contig is misassembled.
+			Real Alignment 1: 2764862 2766564 | 1 1703 | 1703 1703 | 100.0 | NZ_CP017995.1 NODE_35_length_13252_cov_53.811277
+			  Extensive misassembly (relocation, inconsistency = 7579) between these two alignments
+			Real Alignment 2: 2774144 2785692 | 1704 13252 | 11549 11549 | 100.0 | NZ_CP017995.1 NODE_35_length_13252_cov_53.811277
+
+CONTIG: NODE_36_length_12891_cov_52.164491 (12891bp)
+Best alignment score: 12891.0 (LEN: 12891, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2332108 2344998 | 12891 1 | 12891 12891 | 100.0 | NZ_CP017995.1 NODE_36_length_12891_cov_52.164491
+
+CONTIG: NODE_37_length_12055_cov_50.764168 (12055bp)
+Best alignment score: 12019.9 (LEN: 12038, IDY: 99.85), Total number of alignments: 1
+		One align captures most of this contig: 1999960 2011998 | 12038 1 | 12039 12038 | 99.85 | NZ_CP017995.1 NODE_37_length_12055_cov_50.764168
+
+CONTIG: NODE_38_length_6822_cov_50.025732 (6822bp)
+Best alignment score: 6822.0 (LEN: 6822, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2174477 2181298 | 1 6822 | 6822 6822 | 100.0 | NZ_CP017995.1 NODE_38_length_6822_cov_50.025732
+
+CONTIG: NODE_39_length_6258_cov_50.495110 (6258bp)
+Best alignment score: 6258.0 (LEN: 6258, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 254243 260500 | 6258 1 | 6258 6258 | 100.0 | NZ_CP017995.1 NODE_39_length_6258_cov_50.495110
+
+CONTIG: NODE_40_length_6176_cov_51.130950 (6176bp)
+Best alignment score: 6174.8 (LEN: 6176, IDY: 99.98), Total number of alignments: 1
+		One align captures most of this contig: 2242817 2248992 | 6176 1 | 6176 6176 | 99.98 | NZ_CP017995.1 NODE_40_length_6176_cov_51.130950
+
+CONTIG: NODE_41_length_5875_cov_50.229757 (5875bp)
+Best alignment score: 5875.0 (LEN: 5875, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 420410 426284 | 1 5875 | 5875 5875 | 100.0 | NZ_CP017995.1 NODE_41_length_5875_cov_50.229757
+
+CONTIG: NODE_42_length_5403_cov_50.931810 (5403bp)
+Best alignment score: 5403.0 (LEN: 5403, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 871917 877319 | 5403 1 | 5403 5403 | 100.0 | NZ_CP017995.1 NODE_42_length_5403_cov_50.931810
+
+CONTIG: NODE_43_length_4652_cov_49.068452 (4652bp)
+Best alignment score: 4631.0 (LEN: 4631, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 1995334 1999964 | 1 4631 | 4631 4631 | 100.0 | NZ_CP017995.1 NODE_43_length_4652_cov_49.068452
+
+CONTIG: NODE_44_length_3978_cov_328.267627 (3978bp)
+Best alignment score: 3978.0 (LEN: 3978, IDY: 100.00), Total number of alignments: 6
+		This contig has 6 significant alignments. [An ambiguously mapped contig]
+		Using only first of these alignment (option --ambiguity-usage is set to "one"):
+			Alignment: 2250433 2254410 | 1 3978 | 3978 3978 | 100.0 | NZ_CP017995.1 NODE_44_length_3978_cov_328.267627
+			Skipping alignment 2259300 2263277 | 1 3978 | 3978 3978 | 99.95 | NZ_CP017995.1 NODE_44_length_3978_cov_328.267627
+			Skipping alignment 764061 768039 | 3978 1 | 3979 3978 | 99.92 | NZ_CP017995.1 NODE_44_length_3978_cov_328.267627
+			Skipping alignment 2681199 2685175 | 1 3978 | 3977 3978 | 99.92 | NZ_CP017995.1 NODE_44_length_3978_cov_328.267627
+			Skipping alignment 76617 80592 | 3978 1 | 3976 3978 | 99.55 | NZ_CP017995.1 NODE_44_length_3978_cov_328.267627
+			Skipping alignment 1311474 1315450 | 3978 1 | 3977 3978 | 99.45 | NZ_CP017995.1 NODE_44_length_3978_cov_328.267627
+
+CONTIG: NODE_45_length_3330_cov_54.214566 (3330bp)
+Best alignment score: 3330.0 (LEN: 3330, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2685779 2689108 | 1 3330 | 3330 3330 | 100.0 | NZ_CP017995.1 NODE_45_length_3330_cov_54.214566
+
+CONTIG: NODE_46_length_2975_cov_106.266418 (2975bp)
+Best alignment score: 2975.0 (LEN: 2975, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 2255072 2258046 | 2975 1 | 2975 2975 | 100.0 | NZ_CP017995.1 NODE_46_length_2975_cov_106.266418
+
+CONTIG: NODE_47_length_1717_cov_85.772406 (1717bp)
+Best alignment score: 1698.1 (LEN: 1717, IDY: 98.90), Total number of alignments: 2
+		This contig has 2 significant alignments. [An ambiguously mapped contig]
+		Using only first of these alignment (option --ambiguity-usage is set to "one"):
+			Alignment: 877299 879015 | 1 1717 | 1717 1717 | 98.9 | NZ_CP017995.1 NODE_47_length_1717_cov_85.772406
+			Skipping alignment 2011978 2013694 | 1 1717 | 1717 1717 | 98.66 | NZ_CP017995.1 NODE_47_length_1717_cov_85.772406
+
+CONTIG: NODE_48_length_1649_cov_90.777641 (1649bp)
+Best alignment score: 1649.0 (LEN: 1649, IDY: 100.00), Total number of alignments: 2
+		This contig has 2 significant alignments. [An ambiguously mapped contig]
+		Using only first of these alignment (option --ambiguity-usage is set to "one"):
+			Alignment: 252615 254263 | 1649 1 | 1649 1649 | 100.0 | NZ_CP017995.1 NODE_48_length_1649_cov_90.777641
+			Skipping alignment 1435151 1436800 | 1 1649 | 1650 1649 | 99.82 | NZ_CP017995.1 NODE_48_length_1649_cov_90.777641
+
+CONTIG: NODE_49_length_1641_cov_99.257407 (1641bp)
+Best alignment score: 1618.0 (LEN: 1641, IDY: 98.60), Total number of alignments: 1
+		One align captures most of this contig: 2344978 2346617 | 1641 1 | 1640 1641 | 98.6 | NZ_CP017995.1 NODE_49_length_1641_cov_99.257407
+
+CONTIG: NODE_50_length_1275_cov_91.159490 (1275bp)
+Best alignment score: 1271.0 (LEN: 1275, IDY: 99.69), Total number of alignments: 2
+		Skipping these alignments as insignificant (option --ambiguity-score is set to "0.99"):
+			Skipping alignment 2181278 2182551 | 1 1275 | 1274 1275 | 98.27 | NZ_CP017995.1 NODE_50_length_1275_cov_91.159490
+		One align captures most of this contig: 1014976 1016250 | 1 1275 | 1275 1275 | 99.69 | NZ_CP017995.1 NODE_50_length_1275_cov_91.159490
+
+CONTIG: NODE_51_length_1114_cov_104.994511 (1114bp)
+Best alignment score: 1088.0 (LEN: 1114, IDY: 97.67), Total number of alignments: 2
+		This contig has 2 significant alignments. [An ambiguously mapped contig]
+		Using only first of these alignment (option --ambiguity-usage is set to "one"):
+			Alignment: 870508 871621 | 1114 1 | 1114 1114 | 97.67 | NZ_CP017995.1 NODE_51_length_1114_cov_104.994511
+			Skipping alignment 1912432 1913545 | 1114 1 | 1114 1114 | 97.67 | NZ_CP017995.1 NODE_51_length_1114_cov_104.994511
+
+CONTIG: NODE_52_length_1048_cov_318.449854 (1048bp)
+Best alignment score: 1048.0 (LEN: 1048, IDY: 100.00), Total number of alignments: 6
+		This contig has 6 significant alignments. [An ambiguously mapped contig]
+		Using only first of these alignment (option --ambiguity-usage is set to "one"):
+			Alignment: 2249370 2250417 | 1 1048 | 1048 1048 | 100.0 | NZ_CP017995.1 NODE_52_length_1048_cov_318.449854
+			Skipping alignment 2258237 2259284 | 1 1048 | 1048 1048 | 100.0 | NZ_CP017995.1 NODE_52_length_1048_cov_318.449854
+			Skipping alignment 80608 81656 | 1048 1 | 1049 1048 | 99.81 | NZ_CP017995.1 NODE_52_length_1048_cov_318.449854
+			Skipping alignment 2680135 2681183 | 1 1048 | 1049 1048 | 99.81 | NZ_CP017995.1 NODE_52_length_1048_cov_318.449854
+			Skipping alignment 1315466 1316514 | 1048 1 | 1049 1048 | 99.81 | NZ_CP017995.1 NODE_52_length_1048_cov_318.449854
+			Skipping alignment 768048 769095 | 1048 1 | 1048 1048 | 99.81 | NZ_CP017995.1 NODE_52_length_1048_cov_318.449854
+
+CONTIG: NODE_53_length_1037_cov_45.125000 (1037bp)
+Best alignment score: 1037.0 (LEN: 1037, IDY: 100.00), Total number of alignments: 1
+		One align captures most of this contig: 1604521 1605557 | 1 1037 | 1037 1037 | 100.0 | NZ_CP017995.1 NODE_53_length_1037_cov_45.125000
+
+CONTIG: NODE_54_length_559_cov_74.918216 (559bp)
+Best alignment score: 541.0 (LEN: 559, IDY: 96.78), Total number of alignments: 1
+		One align captures most of this contig: 426264 426822 | 1 559 | 559 559 | 96.78 | NZ_CP017995.1 NODE_54_length_559_cov_74.918216
+
+Analyzing coverage...
+Writing SNPs into /content/genome_work/quast/CG_reference_comparison/contigs_reports/minimap_output/k21.used_snps
+
+Analysis is finished!
+Founded SNPs were written into /content/genome_work/quast/CG_reference_comparison/contigs_reports/minimap_output/k21.used_snps
+
+Results:
+	Local Misassemblies: 0
+	Misassemblies: 1
+		Relocations: 1
+		Translocations: 0
+		Inversions: 0
+	Scaffold gap extensive misassemblies: 0
+	Scaffold gap local misassemblies: 0
+	Misassembled Contigs: 1
+	Misassembled Contig Bases: 13252
+	Misassemblies Inter-Contig Overlap ("Extra" Aligned Bases): 0
+Unaligned Contigs: 0 + 0 part
+Half Unaligned Contigs with Misassemblies: 0
+Unaligned Bases in Fully and Partially Unaligned Contigs: 0
+
+Ambiguously Mapped Contigs: 5
+Total Bases in Ambiguously Mapped Contigs: 9506
+"Extra" Aligned Bases in Ambiguously Mapped Contigs: 0
+Note that --allow-ambiguity option was set to "one" and only first alignment per each of these contigs was used (there is no "extra" aligned bases).
+
+	Covered Bases in Reference: 2788421
+	Raw Aligned Bases in Assembly: 2788447
+	Total Aligned Bases in Assembly (with "Extras"): 2788447
+
+	SNPs: 350
+	Insertions: 97
+	Deletions: 376
+

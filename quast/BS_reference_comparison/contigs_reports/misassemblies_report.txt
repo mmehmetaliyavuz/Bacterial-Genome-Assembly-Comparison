@@ -1,0 +1,23 @@
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                     SPAdes  MEGAHIT  Velvet  SKESA  k21  k33  k55  k77
+# misassemblies              0       0        0       0      0    0    0    0  
+  # contig misassemblies     0       0        0       0      0    0    0    0  
+    # c. relocations         0       0        0       0      0    0    0    0  
+    # c. translocations      0       0        0       0      0    0    0    0  
+    # c. inversions          0       0        0       0      0    0    0    0  
+  # scaffold misassemblies   0       0        0       0      0    0    0    0  
+    # s. relocations         0       0        0       0      0    0    0    0  
+    # s. translocations      0       0        0       0      0    0    0    0  
+    # s. inversions          0       0        0       0      0    0    0    0  
+# misassembled contigs       0       0        0       0      0    0    0    0  
+Misassembled contigs length  0       0        0       0      0    0    0    0  
+# local misassemblies        0       1        0       0      0    0    0    0  
+# scaffold gap ext. mis.     0       0        0       0      0    0    0    0  
+# scaffold gap loc. mis.     0       0        3       0      0    0    0    0  
+# unaligned mis. contigs     0       0        0       0      0    0    0    0  
+# mismatches                 57      51       100     6      340  190  94   60 
+# indels                     13      25       83      15     41   18   15   13 
+    # indels (<= 5 bp)       13      22       29      15     40   17   15   13 
+    # indels (> 5 bp)        0       3        54      0      1    1    0    0  
+Indels length                14      401      2209    16     100  101  18   14 

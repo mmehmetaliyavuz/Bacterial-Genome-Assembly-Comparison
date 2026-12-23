@@ -1,0 +1,25 @@
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                    SPAdes    MEGAHIT   Velvet    SKESA   
+# contigs (>= 0 bp)         180       153       282       80      
+# contigs (>= 1000 bp)      81        72        75        70      
+# contigs (>= 5000 bp)      62        50        57        56      
+# contigs (>= 10000 bp)     54        46        52        51      
+# contigs (>= 25000 bp)     45        41        45        44      
+# contigs (>= 50000 bp)     29        26        29        30      
+Total length (>= 0 bp)      4577269   4596321   4568603   4558790 
+Total length (>= 1000 bp)   4553512   4568832   4537145   4553199 
+Total length (>= 5000 bp)   4512748   4511480   4502315   4521132 
+Total length (>= 10000 bp)  4451871   4481000   4467533   4482126 
+Total length (>= 25000 bp)  4292014   4404508   4362351   4363968 
+Total length (>= 50000 bp)  3711830   3885947   3781224   3858220 
+# contigs                   95        82        88        76      
+Largest contig              414005    414517    413685    413848  
+Total length                4563017   4575666   4546677   4557039 
+GC (%)                      50.75     50.74     50.74     50.75   
+N50                         125504    173583    132498    132444  
+N90                         33125     40332     37683     40053   
+auN                         148477.1  172249.1  160737.0  158708.3
+L50                         12        10        11        11      
+L90                         39        32        37        36      
+# N's per 100 kbp           0.00      0.00      34.11     0.00    

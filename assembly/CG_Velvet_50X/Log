@@ -1,0 +1,22 @@
+Mon Dec 21 11:06:21 2026
+ velveth /content/genome_work/assembly/CG_Velvet_50X 31 -fastq.gz -shortPaired -separate /content/genome_work/clean_data/CG_50X_R1.fastq.gz /content/genome_work/clean_data/CG_50X_R2.fastq.gz
+Version 1.2.09
+Copyright 2007, 2008 Daniel Zerbino (zerbino@ebi.ac.uk)
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+Compilation settings:
+CATEGORIES = 2
+MAXKMERLENGTH = 31
+
+Mon Dec 21 11:06:57 2026
+ velvetg /content/genome_work/assembly/CG_Velvet_50X -exp_cov auto -cov_cutoff auto
+Version 1.2.09
+Copyright 2007, 2008 Daniel Zerbino (zerbino@ebi.ac.uk)
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+Compilation settings:
+CATEGORIES = 2
+MAXKMERLENGTH = 31
+
+Median coverage depth = 45.855552
+Final graph has 169 nodes and n50 of 295365, max 508978, total 2806481, using 1104617/1105008 reads

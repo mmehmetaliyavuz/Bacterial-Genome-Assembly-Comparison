@@ -1,0 +1,21 @@
+reference chromosomes:
+	NC_009004.1 (total length: 2529478 bp, total length without N's: 2529478 bp, maximal covered length: 2339939 bp)
+
+total genome size: 2529478
+
+gap min size: 50
+partial gene/operon min size: 100
+
+
+
+assembly                 | genome    | duplication | gaps      | genes     | partial   | operons   | partial   |
+                         | fraction  | ratio       | number    |           | genes     |           | operons   |
+========================================================================================================================
+SPAdes                   | 92.168    | 1.001       | 69        | -         | -         | -         | -         |
+MEGAHIT                  | 92.507    | 1.001       | 59        | -         | -         | -         | -         |
+Velvet                   | 91.290    | 1.000       | 101       | -         | -         | -         | -         |
+SKESA                    | 91.707    | 1.000       | 73        | -         | -         | -         | -         |
+k21                      | 90.954    | 1.024       | 92        | -         | -         | -         | -         |
+k33                      | 91.436    | 1.024       | 81        | -         | -         | -         | -         |
+k55                      | 91.941    | 1.000       | 74        | -         | -         | -         | -         |
+k77                      | 92.175    | 1.001       | 68        | -         | -         | -         | -         |

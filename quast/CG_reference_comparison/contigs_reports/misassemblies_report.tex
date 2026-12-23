@@ -1,0 +1,32 @@
+\documentclass[12pt,a4paper]{article}
+\begin{document}
+\begin{table}[ht]
+\begin{center}
+\caption{All statistics are based on contigs of size $\geq$ 500 bp, unless otherwise noted (e.g., "\# contigs ($\geq$ 0 bp)" and "Total length ($\geq$ 0 bp)" include all contigs).}
+\begin{tabular}{|l*{8}{|r}|}
+\hline
+Assembly & SPAdes & MEGAHIT & Velvet & SKESA & k21 & k33 & k55 & k77 \\ \hline
+\# misassemblies & {\bf 1} & 2 & {\bf 1} & {\bf 1} & {\bf 1} & {\bf 1} & {\bf 1} & {\bf 1} \\ \hline
+\hspace{2mm}\# contig misassemblies & 1 & 2 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+\hspace{5mm}\# c. relocations & 1 & 2 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+\hspace{5mm}\# c. translocations & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\hspace{5mm}\# c. inversions & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\hspace{2mm}\# scaffold misassemblies & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\hspace{5mm}\# s. relocations & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\hspace{5mm}\# s. translocations & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\hspace{5mm}\# s. inversions & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\# misassembled contigs & {\bf 1} & 2 & {\bf 1} & {\bf 1} & {\bf 1} & {\bf 1} & {\bf 1} & {\bf 1} \\ \hline
+Misassembled contigs length & 226392 & 564855 & 225748 & 226817 & {\bf 13252} & 147321 & 226183 & 226392 \\ \hline
+\# local misassemblies & {\bf 0} & 2 & 1 & 1 & {\bf 0} & {\bf 0} & {\bf 0} & {\bf 0} \\ \hline
+\# scaffold gap ext. mis. & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\# scaffold gap loc. mis. & {\bf 0} & {\bf 0} & 3 & {\bf 0} & {\bf 0} & {\bf 0} & {\bf 0} & {\bf 0} \\ \hline
+\# unaligned mis. contigs & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\# mismatches & 30 & 34 & 117 & {\bf 5} & 350 & 106 & 52 & 51 \\ \hline
+\# indels & 6 & 20 & 53 & {\bf 0} & 75 & 14 & 7 & 6 \\ \hline
+\hspace{5mm}\# indels ($\leq$ 5 bp) & 6 & 16 & 26 & {\bf 0} & 59 & 10 & 6 & 6 \\ \hline
+\hspace{5mm}\# indels ($>$ 5 bp) & {\bf 0} & 4 & 27 & {\bf 0} & 16 & 4 & 1 & {\bf 0} \\ \hline
+Indels length & 12 & 154 & 936 & {\bf 0} & 473 & 201 & 66 & 12 \\ \hline
+\end{tabular}
+\end{center}
+\end{table}
+\end{document}

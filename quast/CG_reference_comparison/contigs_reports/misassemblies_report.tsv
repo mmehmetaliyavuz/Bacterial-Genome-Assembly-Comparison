@@ -1,0 +1,21 @@
+Assembly	SPAdes	MEGAHIT	Velvet	SKESA	k21	k33	k55	k77
+# misassemblies	1	2	1	1	1	1	1	1
+  # contig misassemblies	1	2	1	1	1	1	1	1
+    # c. relocations	1	2	1	1	1	1	1	1
+    # c. translocations	0	0	0	0	0	0	0	0
+    # c. inversions	0	0	0	0	0	0	0	0
+  # scaffold misassemblies	0	0	0	0	0	0	0	0
+    # s. relocations	0	0	0	0	0	0	0	0
+    # s. translocations	0	0	0	0	0	0	0	0
+    # s. inversions	0	0	0	0	0	0	0	0
+# misassembled contigs	1	2	1	1	1	1	1	1
+Misassembled contigs length	226392	564855	225748	226817	13252	147321	226183	226392
+# local misassemblies	0	2	1	1	0	0	0	0
+# scaffold gap ext. mis.	0	0	0	0	0	0	0	0
+# scaffold gap loc. mis.	0	0	3	0	0	0	0	0
+# unaligned mis. contigs	0	0	0	0	0	0	0	0
+# mismatches	30	34	117	5	350	106	52	51
+# indels	6	20	53	0	75	14	7	6
+    # indels (<= 5 bp)	6	16	26	0	59	10	6	6
+    # indels (> 5 bp)	0	4	27	0	16	4	1	0
+Indels length	12	154	936	0	473	201	66	12

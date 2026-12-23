@@ -1,0 +1,5 @@
+Species,Genome_Size_Mb,GC_Content,Gram
+Escherichia coli,4.6,51,Negative
+Bacillus subtilis,4.2,44,Positive
+Salmonella enterica,4.8,52,Negative
+Staphylococcus aureus,2.8,33,Positive

@@ -1,0 +1,9 @@
+Assembly	# misassemblies	  # contig misassemblies	    # c. relocations	    # c. translocations	    # c. inversions	  # scaffold misassemblies	    # s. relocations	    # s. translocations	    # s. inversions	# misassembled contigs	Misassembled contigs length	# local misassemblies	# scaffold gap ext. mis.	# scaffold gap loc. mis.	# unaligned mis. contigs	# mismatches	# indels	    # indels (<= 5 bp)	    # indels (> 5 bp)	Indels length
+SPAdes	1	1	1	0	0	0	0	0	0	1	226392	0	0	0	0	30	6	6	0	12
+MEGAHIT	2	2	2	0	0	0	0	0	0	2	564855	2	0	0	0	34	20	16	4	154
+Velvet	1	1	1	0	0	0	0	0	0	1	225748	1	0	3	0	117	53	26	27	936
+SKESA	1	1	1	0	0	0	0	0	0	1	226817	1	0	0	0	5	0	0	0	0
+k21	1	1	1	0	0	0	0	0	0	1	13252	0	0	0	0	350	75	59	16	473
+k33	1	1	1	0	0	0	0	0	0	1	147321	0	0	0	0	106	14	10	4	201
+k55	1	1	1	0	0	0	0	0	0	1	226183	0	0	0	0	52	7	6	1	66
+k77	1	1	1	0	0	0	0	0	0	1	226392	0	0	0	0	51	6	6	0	12

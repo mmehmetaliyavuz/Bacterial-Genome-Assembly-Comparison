@@ -1,0 +1,10 @@
+,Filtreleme öncesi,Filtreleme sonrası
+total_reads,3260264.0,3076990.0
+total_bases,492299864.0,441836938.0
+q20_bases,445944761.0,410494925.0
+q30_bases,412984048.0,382679682.0
+q20_rate,0.90584,0.929064
+q30_rate,0.838887,0.866111
+read1_mean_length,151.0,143.0
+read2_mean_length,151.0,143.0
+gc_content,0.439443,0.429739

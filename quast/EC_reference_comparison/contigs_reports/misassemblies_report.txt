@@ -1,0 +1,23 @@
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                     SPAdes  MEGAHIT  Velvet  SKESA   k21    k33     k55     k77   
+# misassemblies              1       1        3       1       1      2       1       1     
+  # contig misassemblies     1       1        2       1       1      2       1       1     
+    # c. relocations         1       1        2       1       1      2       1       1     
+    # c. translocations      0       0        0       0       0      0       0       0     
+    # c. inversions          0       0        0       0       0      0       0       0     
+  # scaffold misassemblies   0       0        1       0       0      0       0       0     
+    # s. relocations         0       0        0       0       0      0       0       0     
+    # s. translocations      0       0        0       0       0      0       0       0     
+    # s. inversions          0       0        1       0       0      0       0       0     
+# misassembled contigs       1       1        3       1       1      2       1       1     
+Misassembled contigs length  107429  124377   366821  107863  62662  258771  107328  107429
+# local misassemblies        2       4        5       2       2      2       2       2     
+# scaffold gap ext. mis.     0       0        0       0       0      0       0       0     
+# scaffold gap loc. mis.     0       0        3       0       0      0       0       0     
+# unaligned mis. contigs     0       0        0       0       0      0       0       0     
+# mismatches                 40      138      305     9       603    241     74      40    
+# indels                     14      21       157     5       60     36      22      14    
+    # indels (<= 5 bp)       7       4        89      2       51     28      11      7     
+    # indels (> 5 bp)        7       17       68      3       9      8       11      7     
+Indels length                859     2788     4498    686     843    415     1202    859   

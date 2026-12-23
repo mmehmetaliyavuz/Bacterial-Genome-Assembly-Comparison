@@ -1,0 +1,10 @@
+[M::mm_idx_gen::0.170*0.88] collected minimizers
+[M::mm_idx_gen::0.237*0.79] sorted minimizers
+[M::main::0.237*0.79] loaded/built the index for 1 target sequence(s)
+[M::mm_mapopt_update::0.260*0.75] mid_occ = 200
+[M::mm_idx_stat] kmer size: 19; skip: 19; is_hpc: 0; #seq: 1
+[M::mm_idx_stat::0.267*0.75] distinct minimizers: 241690 (98.80% are singletons); average occurrences: 1.048; average spacing: 9.990; total length: 2529478
+[M::worker_pipeline::1.732*0.92] mapped 80 sequences
+[M::main] Version: 2.24-r1122
+[M::main] CMD: /usr/local/lib/python3.13/dist-packages/quast_libs/minimap2/minimap2 -c -x asm10 -B5 -O4,16 --no-long-join -r 200 -N 50 -s 65 -z 200 --mask-level 0.9 --min-occ 200 -g 2500 --score-N 2 --cs -t 1 /content/genome_work/quast/LL_reference_comparison/quast_corrected_input/LL_reference.fasta /content/genome_work/quast/LL_reference_comparison/quast_corrected_input/SPAdes.fasta
+[M::main] Real time: 1.741 sec; CPU: 1.608 sec; Peak RSS: 0.150 GB

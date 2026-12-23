@@ -1,0 +1,2 @@
+Species,Run,Genome_size_bp,Coverage_before_sampling,Sampling_fraction,Random_seed,Read_pairs,Total_bases,Target_coverage,Actual_coverage,Paired_end_verified
+Escherichia coli,SRR40833085,4600000,170.4010654347826,0.2934253953895402,42,777819,229782957,50,49.952816739130434,True

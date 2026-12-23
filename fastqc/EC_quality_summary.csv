@@ -1,0 +1,10 @@
+,Before filtering,After filtering
+total_reads,5406790.0,5306156.0
+total_bases,794890975.0,783844901.0
+q20_bases,767933258.0,760055425.0
+q30_bases,745069096.0,739993463.0
+q20_rate,0.966086,0.96965
+q30_rate,0.937322,0.944056
+read1_mean_length,147.0,147.0
+read2_mean_length,147.0,147.0
+gc_content,0.511348,0.510194

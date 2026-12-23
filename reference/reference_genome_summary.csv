@@ -1,0 +1,5 @@
+Prefix,Accession,Description,Genome length (bp),GC (%),File
+BS,NC_000964.3,NC_000964.3 Bacillus subtilis subsp. subtilis str. 168 complete genome,4215606,43.51,/content/drive/MyDrive/Genome_Assembly/reference/BS_reference.fasta
+EC,NC_000913.3,"NC_000913.3 Escherichia coli str. K-12 substr. MG1655, complete genome",4641652,50.79,/content/drive/MyDrive/Genome_Assembly/reference/EC_reference.fasta
+LL,NC_009004.1,"NC_009004.1 Lactococcus cremoris subsp. cremoris MG1363, complete sequence",2529478,35.75,/content/drive/MyDrive/Genome_Assembly/reference/LL_reference.fasta
+CG,NZ_CP017995.1,"NZ_CP017995.1 Corynebacterium glutamicum strain C1 chromosome, complete genome",2843369,54.29,/content/drive/MyDrive/Genome_Assembly/reference/CG_reference.fasta

@@ -1,0 +1,15 @@
+Parametre,Birim,Değerlendirme türü
+N50,bp,Referanstan bağımsız
+L50,adet,Referanstan bağımsız
+Contig count,adet,Referanstan bağımsız
+Total length,bp,Referanstan bağımsız
+Largest contig,bp,Referanstan bağımsız
+GC content,%,Referanstan bağımsız
+Runtime,s,Hesaplamalı performans
+Peak RAM,MB,Hesaplamalı performans
+Genome fraction,%,Referans temelli
+NA50,bp,Referans temelli
+NGA50,bp,Referans temelli
+Misassemblies,adet,Referans temelli
+Mismatches per 100 kbp,adet/100 kbp,Referans temelli
+Indels per 100 kbp,adet/100 kbp,Referans temelli

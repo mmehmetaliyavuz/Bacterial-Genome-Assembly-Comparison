@@ -1,0 +1,23 @@
+	Command being timed: "skesa --reads /content/genome_work/clean_data/EC_50X_R1.fastq.gz,/content/genome_work/clean_data/EC_50X_R2.fastq.gz --cores 2 --memory 8 --contigs_out /content/genome_work/assembly/EC_SKESA_50X/contigs.fasta"
+	User time (seconds): 913.37
+	System time (seconds): 36.03
+	Percent of CPU this job got: 156%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:06.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3441440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 59
+	Minor (reclaiming a frame) page faults: 6925561
+	Voluntary context switches: 507574
+	Involuntary context switches: 671363
+	Swaps: 0
+	File system inputs: 9656
+	File system outputs: 8912
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

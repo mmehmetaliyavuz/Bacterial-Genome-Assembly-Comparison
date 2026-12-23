@@ -1,0 +1,46 @@
+SRA Toolkit:
+fasterq-dump : 3.0.3 ( 3.0.2 )
+
+FastQC:
+[0.031s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate
+[0.031s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate
+FastQC v0.12.1
+
+fastp:
+fastp 0.23.4
+
+MultiQC:
+multiqc, version 1.35
+
+SPAdes:
+SPAdes genome assembler v3.15.5
+/usr/share/spades/spades_pipeline/support.py:531: SyntaxWarning: invalid escape sequence '\d'
+  return [atoi(c) for c in re.split("(\d+)", text)]
+
+MEGAHIT:
+MEGAHIT v1.2.9
+
+Velvet:
+velveth - simple hashing program
+Version 1.2.09
+
+Copyright 2007, 2008 Daniel Zerbino (zerbino@ebi.ac.uk)
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Compilation settings:
+CATEGORIES = 2
+MAXKMERLENGTH = 31
+
+Usage:
+./velveth directory hash_length {[-file_format][-read_type][-separate|-interleaved] filename1 [filename2 ...]} {...} [options]
+
+	directory	: directory name for output files
+	hash_
+
+SKESA:
+SKESA 2.4.0
+skesa --version
+
+QUAST:
+QUAST v5.2.0

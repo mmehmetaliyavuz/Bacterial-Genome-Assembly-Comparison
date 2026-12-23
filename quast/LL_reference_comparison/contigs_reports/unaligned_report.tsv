@@ -1,0 +1,6 @@
+Assembly	SPAdes	MEGAHIT	Velvet	SKESA	k21	k33	k55	k77
+# fully unaligned contigs	1	1	4	1	3	1	1	1
+Fully unaligned length	4456	4520	4439	4379	4395	4412	4434	4456
+# partially unaligned contigs	0	0	0	0	0	0	0	0
+Partially unaligned length	0	0	0	0	0	0	0	0
+# N's	0	0	541	0	0	0	0	0

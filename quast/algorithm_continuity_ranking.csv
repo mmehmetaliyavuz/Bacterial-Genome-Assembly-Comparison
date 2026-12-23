@@ -1,0 +1,5 @@
+Algorithm,N50 Rank,N90 Rank,auN Rank,# contigs Rank,L50 Rank,L90 Rank,Mean Continuity Rank
+SKESA,2.25,1.75,2.0,1.125,2.25,1.75,1.8541666666666667
+MEGAHIT,2.0,2.75,2.25,2.125,1.875,2.25,2.2083333333333335
+SPAdes,2.75,2.5,3.0,3.25,3.125,3.0,2.9375
+Velvet,3.0,3.0,2.75,3.5,2.75,3.0,3.0

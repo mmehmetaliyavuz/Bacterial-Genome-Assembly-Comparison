@@ -1,0 +1,566 @@
+Command line: /usr/libexec/spades/spades.py	-1	/content/genome_work/clean_data/EC_50X_R1.fastq.gz	-2	/content/genome_work/clean_data/EC_50X_R2.fastq.gz	-o	/content/genome_work/assembly/EC_SPAdes_k21_50X	-k	21	-t	2	-m	8	
+
+System information:
+  SPAdes version: 3.15.5
+  Python version: 3.13.18
+  OS: Linux-6.6.159+-x86_64-with-glibc2.39
+
+Output dir: /content/genome_work/assembly/EC_SPAdes_k21_50X
+Mode: read error correction and assembling
+Debug mode is turned OFF
+
+Dataset parameters:
+  Standard mode
+  For multi-cell/isolate data we recommend to use '--isolate' option; for single-cell MDA data use '--sc'; for metagenomic data use '--meta'; for RNA-Seq use '--rna'.
+  Reads:
+    Library number: 1, library type: paired-end
+      orientation: fr
+      left reads: ['/content/genome_work/clean_data/EC_50X_R1.fastq.gz']
+      right reads: ['/content/genome_work/clean_data/EC_50X_R2.fastq.gz']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+Read error correction parameters:
+  Iterations: 1
+  PHRED offset will be auto-detected
+  Corrected reads will be compressed
+Assembly parameters:
+  k: [21]
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+Other parameters:
+  Dir for temp files: /content/genome_work/assembly/EC_SPAdes_k21_50X/tmp
+  Threads: 2
+  Memory limit (in Gb): 8
+
+
+======= SPAdes pipeline started. Log can be found here: /content/genome_work/assembly/EC_SPAdes_k21_50X/spades.log
+
+/content/genome_work/clean_data/EC_50X_R1.fastq.gz: max reads length: 151
+/content/genome_work/clean_data/EC_50X_R2.fastq.gz: max reads length: 151
+
+Reads length: 151
+
+
+===== Before start started. 
+
+
+===== Read error correction started. 
+
+
+===== Read error correction started. 
+
+
+== Running: /usr/libexec/spades/spades-hammer /content/genome_work/assembly/EC_SPAdes_k21_50X/corrected/configs/config.info
+
+  0:00:00.000     1M / 21M   INFO    General                 (main.cpp                  :  75)   Starting BayesHammer, built from N/A, git revision N/A
+  0:00:00.009     1M / 21M   INFO    General                 (main.cpp                  :  76)   Loading config from /content/genome_work/assembly/EC_SPAdes_k21_50X/corrected/configs/config.info
+  0:00:00.029     1M / 21M   INFO    General                 (main.cpp                  :  78)   Maximum # of threads to use (adjusted due to OMP capabilities): 2
+  0:00:00.043     1M / 21M   INFO    General                 (memory_limit.cpp          :  54)   Memory limit set to 8 Gb
+  0:00:00.052     1M / 21M   INFO    General                 (main.cpp                  :  86)   Trying to determine PHRED offset
+  0:00:00.061     1M / 21M   INFO    General                 (main.cpp                  :  92)   Determined value is 33
+  0:00:00.072     1M / 21M   INFO    General                 (hammer_tools.cpp          :  38)   Hamming graph threshold tau=1, k=21, subkmer positions = [ 0 10 ]
+  0:00:00.085     1M / 21M   INFO    General                 (main.cpp                  : 113)   Size of aux. kmer data 24 bytes
+     === ITERATION 0 begins ===
+  0:00:00.092     1M / 21M   INFO    General                 (kmer_index_builder.hpp    : 243)   Splitting kmer instances into 16 files using 2 threads. This might take a while.
+  0:00:00.101     1M / 21M   INFO    General                 (file_limit.hpp            :  42)   Open file limit set to 1048576
+  0:00:00.113     1M / 21M   INFO    General                 (kmer_splitter.hpp         :  93)   Memory available for splitting buffers: 1.33332 Gb
+  0:00:00.121     1M / 21M   INFO    General                 (kmer_splitter.hpp         : 101)   Using cell size of 4194304
+  0:00:00.127  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             :  97)   Processing /content/genome_work/clean_data/EC_50X_R1.fastq.gz
+  0:00:25.955  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             : 107)   Processed 262724 reads
+  0:00:46.147  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             : 107)   Processed 524810 reads
+  0:01:05.557  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             : 107)   Processed 777819 reads
+  0:01:05.557  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             :  97)   Processing /content/genome_work/clean_data/EC_50X_R2.fastq.gz
+  0:01:24.017  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             : 107)   Processed 1024703 reads
+  0:01:41.739  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             : 107)   Processed 1269580 reads
+  0:01:59.734  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             : 107)   Processed 1519526 reads
+  0:02:02.240  1153M / 1153M INFO   K-mer Splitting          (kmer_data.cpp             : 112)   Total 1555638 reads processed
+  0:02:02.240     1M / 586M  INFO    General                 (kmer_index_builder.hpp    : 249)   Starting k-mer counting.
+  0:02:04.080     1M / 586M  INFO    General                 (kmer_index_builder.hpp    : 260)   K-mer counting done. There are 22729264 kmers in total.
+  0:02:04.081     1M / 586M  INFO   K-mer Index Building     (kmer_index_builder.hpp    : 395)   Building perfect hash indices
+  0:02:06.848    18M / 586M  INFO   K-mer Index Building     (kmer_index_builder.hpp    : 431)   Index built. Total 22729264 kmers, 16428472 bytes occupied (5.78232 bits per kmer).
+  0:02:06.849    18M / 586M  INFO   K-mer Counting           (kmer_data.cpp             : 354)   Arranging kmers in hash map order
+  0:02:08.709   370M / 586M  INFO    General                 (main.cpp                  : 148)   Clustering Hamming graph.
+  0:05:27.252   370M / 586M  INFO    General                 (main.cpp                  : 155)   Extracting clusters:
+  0:05:27.253   370M / 586M  INFO    General                 (concurrent_dsu.cpp        :  18)   Connecting to root
+  0:05:27.814   370M / 586M  INFO    General                 (concurrent_dsu.cpp        :  34)   Calculating counts
+  0:05:38.670   643M / 664M  INFO    General                 (concurrent_dsu.cpp        :  63)   Writing down entries
+  0:05:51.587   370M / 923M  INFO    General                 (main.cpp                  : 167)   Clustering done. Total clusters: 11304761
+  0:05:51.631   194M / 923M  INFO   K-mer Counting           (kmer_data.cpp             : 371)   Collecting K-mer information, this takes a while.
+  0:05:52.019   718M / 923M  INFO   K-mer Counting           (kmer_data.cpp             : 377)   Processing /content/genome_work/clean_data/EC_50X_R1.fastq.gz
+  0:09:29.598   718M / 923M  INFO   K-mer Counting           (kmer_data.cpp             : 377)   Processing /content/genome_work/clean_data/EC_50X_R2.fastq.gz
+  0:12:59.659   718M / 923M  INFO   K-mer Counting           (kmer_data.cpp             : 384)   Collection done, postprocessing.
+  0:12:59.733   718M / 923M  INFO   K-mer Counting           (kmer_data.cpp             : 397)   There are 22729264 kmers in total. Among them 13112870 (57.6916%) are singletons.
+  0:12:59.734   718M / 923M  INFO    General                 (main.cpp                  : 173)   Subclustering Hamming graph
+  0:13:32.693   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 650)   Subclustering done. Total 11 non-read kmers were generated.
+  0:13:32.693   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 651)   Subclustering statistics:
+  0:13:32.693   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 652)     Total singleton hamming clusters: 4993334. Among them 2739626 (54.8657%) are good
+  0:13:32.693   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 653)     Total singleton subclusters: 21147. Among them 21028 (99.4373%) are good
+  0:13:32.694   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 654)     Total non-singleton subcluster centers: 6348103. Among them 3736046 (58.853%) are good
+  0:13:32.694   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 655)     Average size of non-trivial subcluster: 2.7939 kmers
+  0:13:32.694   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 656)     Average number of sub-clusters per non-singleton cluster: 1.00916
+  0:13:32.694   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 657)     Total solid k-mers: 6496700
+  0:13:32.694   718M / 923M  INFO   Hamming Subclustering    (kmer_cluster.cpp          : 658)     Substitution probabilities: [4,4]((0.952055,0.0368603,0.0108625,0.000222734),(0.0382785,0.95033,0.00125933,0.0101321),(0.0100998,0.00124781,0.950353,0.0382996),(0.000212208,0.010828,0.036843,0.952117))
+  0:13:32.715   718M / 923M  INFO    General                 (main.cpp                  : 178)   Finished clustering.
+  0:13:32.715   718M / 923M  INFO    General                 (main.cpp                  : 197)   Starting solid k-mers expansion in 2 threads.
+  0:15:54.806   718M / 923M  INFO    General                 (main.cpp                  : 218)   Solid k-mers iteration 0 produced 15461 new k-mers.
+  0:18:21.095   718M / 923M  INFO    General                 (main.cpp                  : 218)   Solid k-mers iteration 1 produced 276 new k-mers.
+  0:20:41.516   718M / 923M  INFO    General                 (main.cpp                  : 218)   Solid k-mers iteration 2 produced 17 new k-mers.
+  0:23:05.495   718M / 923M  INFO    General                 (main.cpp                  : 218)   Solid k-mers iteration 3 produced 0 new k-mers.
+  0:23:05.500   718M / 923M  INFO    General                 (main.cpp                  : 222)   Solid k-mers finalized
+  0:23:05.505   718M / 923M  INFO    General                 (hammer_tools.cpp          : 222)   Starting read correction in 2 threads.
+  0:23:05.511   718M / 923M  INFO    General                 (hammer_tools.cpp          : 235)   Correcting pair of reads: /content/genome_work/clean_data/EC_50X_R1.fastq.gz and /content/genome_work/clean_data/EC_50X_R2.fastq.gz
+  0:23:08.308   913M / 929M  INFO    General                 (hammer_tools.cpp          : 170)   Prepared batch 0 of 200000 reads.
+  0:23:41.112   944M / 986M  INFO    General                 (hammer_tools.cpp          : 177)   Processed batch 0
+  0:23:42.801   944M / 986M  INFO    General                 (hammer_tools.cpp          : 187)   Written batch 0
+  0:23:44.628   975M / 1020M INFO    General                 (hammer_tools.cpp          : 170)   Prepared batch 1 of 200000 reads.
+  0:24:14.027   975M / 1020M INFO    General                 (hammer_tools.cpp          : 177)   Processed batch 1
+  0:24:15.600   975M / 1020M INFO    General                 (hammer_tools.cpp          : 187)   Written batch 1
+  0:24:17.348   983M / 1032M INFO    General                 (hammer_tools.cpp          : 170)   Prepared batch 2 of 200000 reads.
+  0:24:48.349   983M / 1032M INFO    General                 (hammer_tools.cpp          : 177)   Processed batch 2
+  0:24:49.437   983M / 1032M INFO    General                 (hammer_tools.cpp          : 187)   Written batch 2
+  0:24:50.487   986M / 1036M INFO    General                 (hammer_tools.cpp          : 170)   Prepared batch 3 of 177819 reads.
+  0:25:18.580   986M / 1036M INFO    General                 (hammer_tools.cpp          : 177)   Processed batch 3
+  0:25:19.904   986M / 1036M INFO    General                 (hammer_tools.cpp          : 187)   Written batch 3
+  0:25:20.093   718M / 1036M INFO    General                 (hammer_tools.cpp          : 276)   Correction done. Changed 504573 bases in 257027 reads.
+  0:25:20.133   718M / 1036M INFO    General                 (hammer_tools.cpp          : 277)   Failed to correct 4496 bases out of 229780789.
+  0:25:20.256     1M / 1036M INFO    General                 (main.cpp                  : 255)   Saving corrected dataset description to /content/genome_work/assembly/EC_SPAdes_k21_50X/corrected/corrected.yaml
+  0:25:20.259     1M / 1036M INFO    General                 (main.cpp                  : 262)   All done. Exiting.
+
+===== Read error correction finished. 
+
+
+===== corrected reads compression started. 
+
+
+== Running: /usr/bin/python3 /usr/share/spades/spades_pipeline/scripts/compress_all.py --input_file /content/genome_work/assembly/EC_SPAdes_k21_50X/corrected/corrected.yaml --ext_python_modules_home /usr/share/spades --max_threads 2 --output_dir /content/genome_work/assembly/EC_SPAdes_k21_50X/corrected --gzip_output
+
+== Compressing corrected reads (with pigz)
+== Files to compress: ['/content/genome_work/assembly/EC_SPAdes_k21_50X/corrected/EC_50X_R1.fastq.00.0_0.cor.fastq', '/content/genome_work/assembly/EC_SPAdes_k21_50X/corrected/EC_50X_R2.fastq.00.0_0.cor.fastq', '/content/genome_work/assembly/EC_SPAdes_k21_50X/corrected/EC_50X_R_unpaired.00.0_0.cor.fastq']
+== Files compression is finished
+== Dataset yaml file is updated
+
+===== corrected reads compression finished. 
+
+
+===== Read error correction finished. 
+
+
+===== Assembling started. 
+
+
+===== K21 started. 
+
+
+== Running: /usr/libexec/spades/spades-core /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/configs/config.info
+
+  0:00:00.000     1M / 21M   INFO    General                 (main.cpp                  :  99)   Loaded config from /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/configs/config.info
+  0:00:00.004     1M / 21M   INFO    General                 (memory_limit.cpp          :  54)   Memory limit set to 8 Gb
+  0:00:00.004     1M / 21M   INFO    General                 (main.cpp                  : 107)   Starting SPAdes, built from N/A, git revision N/A
+  0:00:00.004     1M / 21M   INFO    General                 (main.cpp                  : 108)   Maximum k-mer length: 128
+  0:00:00.004     1M / 21M   INFO    General                 (main.cpp                  : 109)   Assembling dataset (/content/genome_work/assembly/EC_SPAdes_k21_50X/dataset.info) with K=21
+  0:00:00.004     1M / 21M   INFO    General                 (main.cpp                  : 110)   Maximum # of threads to use (adjusted due to OMP capabilities): 2
+  0:00:00.004     1M / 21M   INFO    General                 (pipeline.cpp              : 212)   SPAdes started
+  0:00:00.004     1M / 21M   INFO    General                 (pipeline.cpp              : 225)   Starting from stage: read_conversion
+  0:00:00.004     1M / 21M   INFO    General                 (pipeline.cpp              : 231)   Two-step repeat resolution disabled
+  0:00:00.007     1M / 21M   INFO   GraphCore                (graph_core.hpp            : 672)   Graph created, vertex min_id: 3, edge min_id: 3
+  0:00:00.007     1M / 21M   INFO   GraphCore                (graph_core.hpp            : 673)   Vertex size: 48, edge size: 40
+  0:00:00.010     1M / 21M   INFO    General                 (edge_index.hpp            : 113)   Size of edge index entries: 12/8
+  0:00:00.013     1M / 21M   INFO    General                 (pipeline.cpp              : 242)   Will need read mapping, kmer mapper will be attached
+  0:00:00.015     1M / 21M   INFO   StageManager             (stage.cpp                 : 185)   STAGE == Binary Read Conversion (id: read_conversion)
+  0:00:00.016     1M / 21M   INFO    General                 (read_converter.cpp        :  72)   Converting reads to binary format for library #0 (takes a while)
+  0:00:00.016     1M / 21M   INFO    General                 (read_converter.cpp        :  73)   Converting paired reads
+  0:00:00.913    68M / 92M   INFO    General                 (binary_converter.cpp      :  96)   16384 reads processed
+  0:00:00.956    73M / 103M  INFO    General                 (binary_converter.cpp      :  96)   32768 reads processed
+  0:00:01.024    82M / 124M  INFO    General                 (binary_converter.cpp      :  96)   65536 reads processed
+  0:00:01.584    72M / 160M  INFO    General                 (binary_converter.cpp      :  96)   131072 reads processed
+  0:00:02.568    81M / 173M  INFO    General                 (binary_converter.cpp      :  96)   262144 reads processed
+  0:00:05.963    70M / 179M  INFO    General                 (binary_converter.cpp      :  96)   524288 reads processed
+  0:00:09.289    63M / 179M  INFO    General                 (binary_converter.cpp      : 111)   777679 reads written
+  0:00:09.290    41M / 179M  INFO    General                 (read_converter.cpp        :  86)   Converting single reads
+  0:00:09.292    71M / 179M  INFO    General                 (binary_converter.cpp      : 111)   140 reads written
+  0:00:09.293    61M / 179M  INFO    General                 (read_converter.cpp        :  92)   Converting merged reads
+  0:00:09.294    71M / 179M  INFO    General                 (binary_converter.cpp      : 111)   0 reads written
+  0:00:09.298     1M / 179M  INFO   StageManager             (stage.cpp                 : 185)   STAGE == de Bruijn graph construction (id: construction)
+  0:00:09.299     1M / 179M  INFO    General                 (construction.cpp          : 153)   Max read length 151
+  0:00:09.299     1M / 179M  INFO    General                 (construction.cpp          : 159)   Average read length 147.707
+  0:00:09.300     1M / 179M  INFO    General                 (stage.cpp                 : 117)   PROCEDURE == k+1-mer counting (id: construction:kpomer_counting)
+  0:00:09.300     1M / 179M  INFO    General                 (kmer_index_builder.hpp    : 243)   Splitting kmer instances into 20 files using 2 threads. This might take a while.
+  0:00:09.300     1M / 179M  INFO    General                 (file_limit.hpp            :  42)   Open file limit set to 1048576
+  0:00:09.301     1M / 179M  INFO    General                 (kmer_splitter.hpp         :  93)   Memory available for splitting buffers: 1.33331 Gb
+  0:00:09.301     1M / 179M  INFO    General                 (kmer_splitter.hpp         : 101)   Using cell size of 3355443
+  0:00:32.319  1161M / 1161M INFO    General                 (kmer_splitters.hpp        : 125)   Processed 1936836 reads
+  0:00:47.822  1161M / 1161M INFO    General                 (kmer_splitters.hpp        : 125)   Processed 3110996 reads
+  0:00:47.822     1M / 1092M INFO    General                 (kmer_splitters.hpp        : 131)   Used 3110996 reads
+  0:00:47.937     1M / 1092M INFO    General                 (kmer_index_builder.hpp    : 249)   Starting k-mer counting.
+  0:00:48.056     1M / 1092M INFO    General                 (kmer_index_builder.hpp    : 260)   K-mer counting done. There are 4794058 kmers in total.
+  0:00:48.057     1M / 1092M INFO    General                 (stage.cpp                 : 117)   PROCEDURE == Extension index construction (id: construction:extension_index_construction)
+  0:00:48.058     1M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 438)   Building kmer index
+  0:00:48.060     1M / 1092M INFO    General                 (kmer_index_builder.hpp    : 243)   Splitting kmer instances into 20 files using 2 threads. This might take a while.
+  0:00:48.060     1M / 1092M INFO    General                 (file_limit.hpp            :  42)   Open file limit set to 1048576
+  0:00:48.060     1M / 1092M INFO    General                 (kmer_splitter.hpp         :  93)   Memory available for splitting buffers: 1.3333 Gb
+  0:00:48.060     1M / 1092M INFO    General                 (kmer_splitter.hpp         : 101)   Using cell size of 3355443
+  0:00:49.843  1161M / 1161M INFO    General                 (kmer_splitters.hpp        : 194)   Processed 4794058 kmers
+  0:00:49.843  1161M / 1161M INFO    General                 (kmer_splitters.hpp        : 199)   Used 4794058 kmers.
+  0:00:49.844     1M / 1092M INFO    General                 (kmer_index_builder.hpp    : 249)   Starting k-mer counting.
+  0:00:49.924     1M / 1092M INFO    General                 (kmer_index_builder.hpp    : 260)   K-mer counting done. There are 4789959 kmers in total.
+  0:00:49.924     1M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 395)   Building perfect hash indices
+  0:00:50.328     4M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 431)   Index built. Total 4789959 kmers, 3474424 bytes occupied (5.80285 bits per kmer).
+  0:00:50.328     4M / 1092M INFO    General                 (kmer_index_builder.hpp    : 169)   Merging final buckets.
+  0:00:50.387     9M / 1092M INFO   DeBruijnExtensionIndexBu (kmer_extension_index_build: 100)   Building k-mer extensions from k+1-mers
+  0:00:52.244     9M / 1092M INFO   DeBruijnExtensionIndexBu (kmer_extension_index_build: 105)   Building k-mer extensions from k+1-mers finished.
+  0:00:52.249     9M / 1092M INFO    General                 (stage.cpp                 : 117)   PROCEDURE == Condensing graph (id: construction:graph_condensing)
+  0:00:52.250     9M / 1092M INFO   UnbranchingPathExtractor (debruijn_graph_constructor: 354)   Extracting unbranching paths
+  0:00:55.506    12M / 1092M INFO   UnbranchingPathExtractor (debruijn_graph_constructor: 373)   Extracting unbranching paths finished. 54780 sequences extracted
+  0:00:58.100    12M / 1092M INFO   UnbranchingPathExtractor (debruijn_graph_constructor: 309)   Collecting perfect loops
+  0:00:58.750    12M / 1092M INFO   UnbranchingPathExtractor (debruijn_graph_constructor: 342)   Collecting perfect loops finished. 0 loops collected
+  0:00:58.764    12M / 1092M INFO    General                 (debruijn_graph_constructor: 487)   Total 109560 edges to create
+  0:00:58.764    16M / 1092M INFO    General                 (debruijn_graph_constructor: 489)   Collecting link records
+  0:00:58.825    18M / 1092M INFO    General                 (debruijn_graph_constructor: 491)   Ordering link records
+  0:00:58.843    18M / 1092M INFO    General                 (debruijn_graph_constructor: 493)   Sorting done
+  0:00:58.844    19M / 1092M INFO    General                 (debruijn_graph_constructor: 503)   Total 50681 vertices to create
+  0:00:58.844    23M / 1092M INFO    General                 (debruijn_graph_constructor: 506)   Connecting the graph
+  0:00:58.862    20M / 1092M INFO    General                 (stage.cpp                 : 117)   PROCEDURE == Filling coverage indices (PHM) (id: construction:coverage_filling_phm)
+  0:00:58.863    20M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 395)   Building perfect hash indices
+  0:00:59.540    24M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 431)   Index built. Total 4794058 kmers, 3477432 bytes occupied (5.8029 bits per kmer).
+  0:00:59.552    43M / 1092M INFO    General                 (coverage_hash_map_builder.:  47)   Collecting k-mer coverage information from reads, this takes a while.
+  0:01:54.778    43M / 1092M INFO    General                 (construction.cpp          : 430)   Filling coverage and flanking coverage from PHM
+  0:01:56.868    43M / 1092M INFO    General                 (coverage_filling.hpp      :  82)   Processed 109537 edges
+  0:01:56.899    19M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == EC Threshold Finding (id: ec_threshold_finder)
+  0:01:56.933    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 181)   Kmer coverage valley at: 9
+  0:01:56.935    19M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 201)   K-mer histogram maximum: 41
+  0:01:56.935    19M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 237)   Estimated median coverage: 42. Coverage mad: 10.3782
+  0:01:56.937    19M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 259)   Fitting coverage model
+  0:01:56.995    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 295)   ... iteration 2
+  0:01:57.138    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 295)   ... iteration 4
+  0:01:57.665    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 295)   ... iteration 8
+  0:01:58.171    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 309)   Fitted mean coverage: 42.2929. Fitted coverage std. dev: 8.16396
+  0:01:58.174    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 334)   Probability of erroneous kmer at valley: 0.962281
+  0:01:58.174    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 358)   Preliminary threshold calculated as: 20
+  0:01:58.175    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 362)   Threshold adjusted to: 20
+  0:01:58.176    26M / 1092M INFO    General                 (kmer_coverage_model.cpp   : 375)   Estimated genome size (ignoring repeats): 4540922
+  0:01:58.176    19M / 1092M INFO    General                 (genomic_info_filler.cpp   :  55)   Mean coverage was calculated as 42.2929
+  0:01:58.176    19M / 1092M INFO    General                 (genomic_info_filler.cpp   :  70)   EC coverage threshold value was calculated as 20
+  0:01:58.176    19M / 1092M INFO    General                 (genomic_info_filler.cpp   :  71)   Trusted kmer low bound: 0
+  0:01:58.176    19M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Gap Closer (id: early_gapcloser)
+  0:01:58.182    28M / 1092M INFO    General                 (edge_index.hpp            : 113)   Size of edge index entries: 12/8
+  0:01:58.199    28M / 1092M INFO    General                 (gap_closer.cpp            : 101)   Total edges in tip neighborhood: 22191 out of 109537, length: 198363
+  0:01:58.203    29M / 1092M INFO    General                 (edge_index.hpp            : 167)   Using small index (max_id = 110110)
+  0:01:58.217    29M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 395)   Building perfect hash indices
+  0:01:58.294    29M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 431)   Index built. Total 193720 kmers, 140664 bytes occupied (5.80896 bits per kmer).
+  0:01:58.294    30M / 1092M INFO    General                 (edge_index_builders.hpp   : 265)   Collecting edge information from graph, this takes a while.
+  0:02:19.489    30M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 200000 reads
+  0:02:19.900    30M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 400000 reads
+  0:02:41.046    30M / 1092M INFO    General                 (sequence_mapper_notifier.h:  95)   Total 777679 reads processed
+  0:02:41.054    28M / 1092M INFO    General                 (gap_closer.cpp            : 452)   Initializing gap closer
+  0:02:41.054    28M / 1092M INFO   GapCloser                (gap_closer.cpp            : 359)   Closing short gaps
+  0:02:41.114    28M / 1092M INFO   GapCloser                (gap_closer.cpp            : 391)   Closing short gaps complete: filled 0 gaps after checking 2 candidates
+  0:02:41.126    28M / 1092M INFO    General                 (gap_closer.cpp            : 456)   Gap closer done
+  0:02:41.130    19M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Raw Simplification (id: raw_simplification)
+  0:02:41.131    19M / 1092M INFO    General                 (simplification.cpp        : 127)   PROCEDURE == Initial cleaning
+  0:02:41.132    19M / 1092M INFO    General                 (graph_simplification.hpp  : 662)   Flanking coverage based disconnection disabled
+  0:02:41.132    19M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Self conjugate edge remover
+  0:02:41.142    19M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Self conjugate edge remover triggered 0 times
+  0:02:41.142    19M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Initial tip clipper
+  0:02:41.510    18M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Initial tip clipper triggered 22086 times
+  0:02:41.511    18M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Initial ec remover
+  0:02:41.590    18M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Initial ec remover triggered 2156 times
+  0:02:41.591    18M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Initial isolated edge remover
+  0:02:41.594    18M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Initial isolated edge remover triggered 33 times
+  0:02:41.594    18M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Simplification (id: simplification)
+  0:02:41.595    18M / 1092M INFO    General                 (simplification.cpp        : 368)   Graph simplification started
+  0:02:41.595    18M / 1092M INFO    General                 (graph_simplification.hpp  : 634)   Creating parallel br instance
+  0:02:41.596    18M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 1
+  0:02:41.596    18M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.600    18M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 25 times
+  0:02:41.600    18M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.679    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 690 times
+  0:02:41.679    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.691    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 121 times
+  0:02:41.691    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 2
+  0:02:41.691    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.692    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 2 times
+  0:02:41.692    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.694    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 7 times
+  0:02:41.695    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.698    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 65 times
+  0:02:41.699    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 3
+  0:02:41.699    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.700    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.700    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.703    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 17 times
+  0:02:41.703    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.704    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 16 times
+  0:02:41.704    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 4
+  0:02:41.704    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.704    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.704    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.705    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 6 times
+  0:02:41.705    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.705    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 9 times
+  0:02:41.705    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 5
+  0:02:41.705    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.705    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.705    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.706    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 8 times
+  0:02:41.706    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.706    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 2 times
+  0:02:41.709    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 6
+  0:02:41.709    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.710    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.710    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.710    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 2 times
+  0:02:41.710    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.710    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 2 times
+  0:02:41.711    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 7
+  0:02:41.711    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.711    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.712    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.712    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 1 times
+  0:02:41.712    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.713    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 0 times
+  0:02:41.713    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 8
+  0:02:41.713    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 0 times
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 0 times
+  0:02:41.715    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 9
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 0 times
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 2 times
+  0:02:41.715    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 10
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 0 times
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 4 times
+  0:02:41.715    20M / 1092M INFO    General                 (simplification.cpp        : 373)   PROCEDURE == Simplification cycle, iteration 11
+  0:02:41.715    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:02:41.719    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:02:41.719    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:02:41.728    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 0 times
+  0:02:41.728    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Low coverage edge remover
+  0:02:41.729    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Low coverage edge remover triggered 0 times
+  0:02:41.731    20M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Gap Closer (id: late_gapcloser)
+  0:02:41.735    29M / 1092M INFO    General                 (edge_index.hpp            : 113)   Size of edge index entries: 12/8
+  0:02:41.738    29M / 1092M INFO    General                 (gap_closer.cpp            : 101)   Total edges in tip neighborhood: 6 out of 5240, length: 1124
+  0:02:41.738    29M / 1092M INFO    General                 (edge_index.hpp            : 167)   Using small index (max_id = 110110)
+  0:02:41.739    29M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 395)   Building perfect hash indices
+  0:02:41.739    29M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 431)   Index built. Total 562 kmers, 1184 bytes occupied (16.8541 bits per kmer).
+  0:02:41.739    29M / 1092M INFO    General                 (edge_index_builders.hpp   : 265)   Collecting edge information from graph, this takes a while.
+  0:03:03.564    29M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 200000 reads
+  0:03:03.590    29M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 400000 reads
+  0:03:24.371    29M / 1092M INFO    General                 (sequence_mapper_notifier.h:  95)   Total 777679 reads processed
+  0:03:24.376    29M / 1092M INFO    General                 (gap_closer.cpp            : 452)   Initializing gap closer
+  0:03:24.376    29M / 1092M INFO   GapCloser                (gap_closer.cpp            : 359)   Closing short gaps
+  0:03:24.379    29M / 1092M INFO   GapCloser                (gap_closer.cpp            : 391)   Closing short gaps complete: filled 0 gaps after checking 0 candidates
+  0:03:24.380    29M / 1092M INFO    General                 (gap_closer.cpp            : 456)   Gap closer done
+  0:03:24.382    20M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Simplification Cleanup (id: simplification_cleanup)
+  0:03:24.382    20M / 1092M INFO    General                 (simplification.cpp        : 176)   PROCEDURE == Post simplification
+  0:03:24.382    20M / 1092M INFO    General                 (graph_simplification.hpp  : 448)   Disconnection of relatively low covered edges disabled
+  0:03:24.382    20M / 1092M INFO    General                 (graph_simplification.hpp  : 485)   Complex tip clipping disabled
+  0:03:24.382    20M / 1092M INFO    General                 (graph_simplification.hpp  : 634)   Creating parallel br instance
+  0:03:24.383    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:03:24.384    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:03:24.384    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:03:24.391    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 0 times
+  0:03:24.391    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
+  0:03:24.393    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 0 times
+  0:03:24.393    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+  0:03:24.399    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Bulge remover triggered 0 times
+  0:03:24.400    20M / 1092M INFO    General                 (simplification.cpp        : 327)   Disrupting self-conjugate edges
+  0:03:24.402    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Removing isolated edges
+  0:03:24.403    20M / 1092M INFO   Simplification           (parallel_processing.hpp   : 170)   Removing isolated edges triggered 0 times
+  0:03:24.404    20M / 1092M INFO    General                 (simplification.cpp        : 495)   After simplification:
+  0:03:24.404    20M / 1092M INFO    General                 (simplification.cpp        : 496)     Average coverage = 43.4448
+  0:03:24.406    20M / 1092M INFO    General                 (simplification.cpp        : 497)     Total length = 4530920
+  0:03:24.406    20M / 1092M INFO    General                 (simplification.cpp        : 498)     Median edge length: 10390
+  0:03:24.407    20M / 1092M INFO    General                 (simplification.cpp        : 499)     Edges: 5240
+  0:03:24.407    20M / 1092M INFO    General                 (simplification.cpp        : 500)     Vertices: 3208
+  0:03:24.407    20M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Mismatch Correction (id: mismatch_correction)
+  0:03:24.407    20M / 1092M INFO    General                 (graph_pack.cpp            :  67)   Index refill
+  0:03:24.407    20M / 1092M INFO    General                 (edge_index.hpp            : 156)   Using small index (max_id = 110110)
+  0:03:24.617    20M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 395)   Building perfect hash indices
+  0:03:27.705    23M / 1092M INFO   K-mer Index Building     (kmer_index_builder.hpp    : 431)   Index built. Total 4530895 kmers, 3273232 bytes occupied (5.7794 bits per kmer).
+  0:03:27.713    59M / 1092M INFO    General                 (edge_index_builders.hpp   : 252)   Collecting edge information from graph, this takes a while.
+  0:03:29.683    59M / 1092M INFO    General                 (graph_pack.cpp            :  77)   Normalizing k-mer map. Total 49582 kmers to process
+  0:03:29.725    59M / 1092M INFO    General                 (graph_pack.cpp            :  79)   Normalizing done
+  0:03:29.727    59M / 1092M INFO    General                 (mismatch_correction.cpp   : 400)   Collect potential mismatches
+  0:03:29.824    59M / 1092M INFO    General                 (mismatch_correction.cpp   : 192)   Total 1179 edges (out of 5240) with 7134 potential mismatch positions (6.05089 positions per edge)
+  0:03:29.829    59M / 1092M INFO    General                 (mismatch_correction.cpp   : 402)   Potential mismatches collected
+  0:03:32.382    59M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 200000 reads
+  0:03:32.390    59M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 400000 reads
+  0:03:34.149    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 600000 reads
+  0:03:34.175    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 800000 reads
+  0:03:35.937    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 1000000 reads
+  0:03:35.952    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 1200000 reads
+  0:03:41.146    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 2200000 reads
+  0:03:46.127    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  95)   Total 3110996 reads processed
+  0:03:46.197    59M / 1092M INFO    General                 (mismatch_correction.cpp   : 395)   All edges processed
+  0:03:46.199    59M / 1092M INFO    General                 (mismatch_correction.cpp   : 450)   Corrected 13 nucleotides
+  0:03:46.202    59M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Contig Output (id: contig_output)
+  0:03:46.204    59M / 1092M INFO    General                 (contig_output.hpp         :  16)   Outputting contigs to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/before_rr.fasta
+  0:03:46.292    59M / 1092M INFO    General                 (contig_output_stage.cpp   : 151)   Writing GFA graph to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/assembly_graph_after_simplification.gfa
+  0:03:46.354    59M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Paired Information Counting (id: late_pair_info_count)
+  0:03:46.383    60M / 1092M INFO    General                 (graph_pack.cpp            :  77)   Normalizing k-mer map. Total 50014 kmers to process
+  0:03:46.427    60M / 1092M INFO    General                 (graph_pack.cpp            :  79)   Normalizing done
+  0:03:46.432    60M / 1092M INFO    General                 (pair_info_count.cpp       : 339)   Min edge length for estimation: 10390
+  0:03:46.434    60M / 1092M INFO    General                 (pair_info_count.cpp       : 350)   Estimating insert size for library #0
+  0:03:46.435    60M / 1092M INFO    General                 (pair_info_count.cpp       : 202)   Estimating insert size (takes a while)
+  0:03:46.460   108M / 1092M INFO    General                 (pair_info_count.cpp       :  48)   Selecting usual mapper
+  0:03:50.608   108M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 200000 reads
+  0:03:50.752   108M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 400000 reads
+  0:03:53.755   108M / 1092M INFO    General                 (sequence_mapper_notifier.h:  95)   Total 777679 reads processed
+  0:03:53.847   108M / 1092M INFO    General                 (pair_info_count.cpp       : 220)   Edge pairs: 180165
+  0:03:53.847   108M / 1092M INFO    General                 (pair_info_count.cpp       : 222)   370351 paired reads (47.6226% of all) aligned to long edges
+  0:03:53.848    60M / 1092M INFO    General                 (pair_info_count.cpp       : 369)     Insert size = 373.211, deviation = 157.909, left quantile = 185, right quantile = 591, read length = 151
+  0:03:53.848    60M / 1092M INFO    General                 (pair_info_count.cpp       : 390)   Filtering data for library #0
+  0:03:53.849    60M / 1092M INFO    General                 (pair_info_count.cpp       :  48)   Selecting usual mapper
+  0:03:57.114    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 200000 reads
+  0:03:57.133    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 400000 reads
+  0:04:01.209    60M / 1092M INFO    General                 (sequence_mapper_notifier.h:  95)   Total 777679 reads processed
+  0:04:01.211    60M / 1092M INFO    General                 (pair_info_count.cpp       : 402)   Mapping library #0
+  0:04:01.217    60M / 1092M INFO    General                 (pair_info_count.cpp       : 404)   Mapping paired reads (takes a while)
+  0:04:01.222    60M / 1092M INFO    General                 (pair_info_count.cpp       : 299)   Left insert size quantile 185, right insert size quantile 591, filtering threshold 2, rounding threshold 0
+  0:04:01.237    69M / 1092M INFO    General                 (pair_info_count.cpp       :  48)   Selecting usual mapper
+  0:04:07.147    79M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 200000 reads
+  0:04:07.194    88M / 1092M INFO    General                 (sequence_mapper_notifier.h:  77)   Processed 400000 reads
+  0:04:10.970    99M / 1092M INFO    General                 (sequence_mapper_notifier.h:  95)   Total 777679 reads processed
+  0:04:10.980    90M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Distance Estimation (id: distance_estimation)
+  0:04:10.980    90M / 1092M INFO    General                 (distance_estimation.cpp   : 179)   Processing library #0
+  0:04:10.981    90M / 1092M INFO    General                 (distance_estimation.cpp   : 150)   Weight Filter Done
+  0:04:10.982    90M / 1092M INFO   DistanceEstimator        (distance_estimation.hpp   : 116)   Using SIMPLE distance estimator
+  0:05:09.093   123M / 1092M INFO    General                 (distance_estimation.cpp   :  37)   Filtering info
+  0:05:09.109   123M / 1092M INFO    General                 (pair_info_filters.hpp     : 242)   Start filtering; library index size: 2271216
+  0:05:10.219    99M / 1092M INFO    General                 (pair_info_filters.hpp     : 263)   Done filtering; library index size: 246252
+  0:05:10.222    97M / 1092M INFO    General                 (distance_estimation.cpp   : 156)   Refining clustered pair information
+  0:05:10.326    97M / 1092M INFO    General                 (distance_estimation.cpp   : 158)   The refining of clustered pair information has been finished
+  0:05:10.329    97M / 1092M INFO    General                 (distance_estimation.cpp   : 160)   Improving paired information
+  0:09:50.415   101M / 1092M INFO   PairInfoImprover         (pair_info_improver.hpp    : 104)   Paired info stats: missing = 93549; contradictional = 12832
+  0:09:56.227   102M / 1092M INFO   PairInfoImprover         (pair_info_improver.hpp    : 104)   Paired info stats: missing = 20251; contradictional = 172
+  0:09:56.237   102M / 1092M INFO    General                 (distance_estimation.cpp   : 104)   Filling scaffolding index
+  0:09:56.237   102M / 1092M INFO   DistanceEstimator        (distance_estimation.hpp   : 116)   Using SMOOTHING distance estimator
+  0:10:57.457   102M / 1092M INFO    General                 (distance_estimation.cpp   :  37)   Filtering info
+  0:10:57.458   102M / 1092M INFO    General                 (pair_info_filters.hpp     : 242)   Start filtering; library index size: 11963
+  0:10:57.464   102M / 1092M INFO    General                 (pair_info_filters.hpp     : 263)   Done filtering; library index size: 11963
+  0:10:57.464   102M / 1092M INFO    General                 (distance_estimation.cpp   : 186)   Clearing raw paired index
+  0:10:57.492    72M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Repeat Resolving (id: repeat_resolving)
+  0:10:57.497    72M / 1092M INFO    General                 (repeat_resolving.cpp      :  87)   Using Path-Extend repeat resolving
+  0:10:57.497    72M / 1092M INFO    General                 (launcher.cpp              : 600)   ExSPAnder repeat resolving tool started
+  0:10:57.499    72M / 1092M INFO    General                 (coverage_uniformity_analyz:  25)   genomic coverage is 42.3046 calculated of length 4389083
+  0:10:57.506    83M / 1092M INFO    General                 (launcher.cpp              : 418)   Creating main extenders, unique edge length = 2000
+  0:10:57.506    83M / 1092M INFO    General                 (extenders_logic.cpp       : 334)   Estimated coverage of library #0 is 43.4448
+  0:10:57.506    83M / 1092M INFO    General                 (extenders_logic.cpp       : 345)   Creating extender; library index size: 460826
+  0:10:57.506    83M / 1092M INFO    General                 (extenders_logic.cpp       : 334)   Estimated coverage of library #0 is 43.4448
+  0:10:57.506    83M / 1092M INFO    General                 (extenders_logic.cpp       : 345)   Creating extender; library index size: 460826
+  0:10:57.507    84M / 1092M INFO    General                 (extenders_logic.cpp       : 543)   Using 1 paired-end library
+  0:10:57.508    84M / 1092M INFO    General                 (extenders_logic.cpp       : 544)   Using 1 paired-end scaffolding library
+  0:10:57.508    84M / 1092M INFO    General                 (extenders_logic.cpp       : 545)   Using 0 single read libraries
+  0:10:57.508    84M / 1092M INFO    General                 (launcher.cpp              : 447)   Total number of extenders is 3
+  0:10:57.508    84M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 0 paths from 2602 (0%)
+  0:10:58.032    90M / 1092M INFO    General                 (path_extenders.cpp        :  34)   Processed 128 paths from 2602 (4%)
+  0:10:58.188    92M / 1092M INFO    General                 (path_extenders.cpp        :  34)   Processed 256 paths from 2602 (9%)
+  0:10:58.194    92M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 261 paths from 2602 (10%)
+  0:10:58.294    94M / 1092M INFO    General                 (path_extenders.cpp        :  34)   Processed 512 paths from 2602 (19%)
+  0:10:58.297    94M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 522 paths from 2602 (20%)
+  0:10:58.340    95M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 783 paths from 2602 (30%)
+  0:10:58.458    96M / 1092M INFO    General                 (path_extenders.cpp        :  34)   Processed 1024 paths from 2602 (39%)
+  0:10:58.469    96M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 1044 paths from 2602 (40%)
+  0:10:58.556    97M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 1305 paths from 2602 (50%)
+  0:10:58.588    98M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 1566 paths from 2602 (60%)
+  0:10:58.604    98M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 1827 paths from 2602 (70%)
+  0:10:58.618    98M / 1092M INFO    General                 (path_extenders.cpp        :  34)   Processed 2048 paths from 2602 (78%)
+  0:10:58.619    98M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 2088 paths from 2602 (80%)
+  0:10:58.627    98M / 1092M INFO    General                 (path_extenders.cpp        :  36)   Processed 2349 paths from 2602 (90%)
+  0:10:58.649    98M / 1092M INFO    General                 (launcher.cpp              : 250)   Finalizing paths
+  0:10:58.653    98M / 1092M INFO    General                 (launcher.cpp              : 252)   Deduplicating paths
+  0:10:58.839    97M / 1092M INFO    General                 (launcher.cpp              : 256)   Paths deduplicated
+  0:10:58.839    97M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  60)   Removing overlaps
+  0:10:58.839    97M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  63)   Sorting paths
+  0:10:58.839    97M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  70)   Marking overlaps
+  0:10:58.839    97M / 1092M INFO   OverlapRemover           (overlap_remover.hpp       : 116)   Marking start/end overlaps
+  0:10:59.084    97M / 1092M INFO   OverlapRemover           (overlap_remover.hpp       : 119)   Marking remaining overlaps
+  0:10:59.332    97M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  73)   Splitting paths
+  0:10:59.341   103M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  78)   Deduplicating paths
+  0:10:59.355    97M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  80)   Overlaps removed
+  0:10:59.358    99M / 1092M INFO    General                 (launcher.cpp              : 273)   Paths finalized
+  0:10:59.358    99M / 1092M INFO    General                 (launcher.cpp              : 454)   Closing gaps in paths
+  0:10:59.362   102M / 1092M INFO    General                 (launcher.cpp              : 484)   Gap closing completed
+  0:10:59.364   103M / 1092M INFO    General                 (launcher.cpp              : 302)   Traversing tandem repeats
+  0:10:59.374   103M / 1092M INFO    General                 (launcher.cpp              : 312)   Traversed 2 loops
+  0:10:59.374   103M / 1092M INFO    General                 (launcher.cpp              : 250)   Finalizing paths
+  0:10:59.375   103M / 1092M INFO    General                 (launcher.cpp              : 252)   Deduplicating paths
+  0:10:59.376   103M / 1092M INFO    General                 (launcher.cpp              : 256)   Paths deduplicated
+  0:10:59.376   103M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  60)   Removing overlaps
+  0:10:59.378   103M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  63)   Sorting paths
+  0:10:59.379   103M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  70)   Marking overlaps
+  0:10:59.379   103M / 1092M INFO   OverlapRemover           (overlap_remover.hpp       : 116)   Marking start/end overlaps
+  0:10:59.383   103M / 1092M INFO   OverlapRemover           (overlap_remover.hpp       : 119)   Marking remaining overlaps
+  0:10:59.386   103M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  73)   Splitting paths
+  0:10:59.387   103M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  78)   Deduplicating paths
+  0:10:59.388   103M / 1092M INFO   PEResolver               (pe_resolver.cpp           :  80)   Overlaps removed
+  0:10:59.390   103M / 1092M INFO    General                 (launcher.cpp              : 273)   Paths finalized
+  0:10:59.390   103M / 1092M INFO    General                 (launcher.cpp              : 664)   ExSPAnder repeat resolving tool finished
+  0:10:59.406    76M / 1092M INFO   StageManager             (stage.cpp                 : 185)   STAGE == Contig Output (id: contig_output)
+  0:10:59.409    76M / 1092M INFO    General                 (contig_output.hpp         :  16)   Outputting contigs to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/before_rr.fasta
+  0:10:59.453    76M / 1092M INFO    General                 (contig_output_stage.cpp   : 151)   Writing GFA graph to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/assembly_graph_with_scaffolds.gfa
+  0:10:59.482    76M / 1092M INFO    General                 (contig_output_stage.cpp   : 165)   Outputting FastG graph to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/assembly_graph.fastg
+  0:10:59.577    76M / 1092M INFO    General                 (contig_output_stage.cpp   : 196)   Breaking scaffolds
+  0:10:59.607    85M / 1092M INFO    General                 (contig_output_stage.cpp   :  98)   Outputting contigs to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/final_contigs.fasta
+  0:10:59.629    85M / 1092M INFO    General                 (contig_output_stage.cpp   : 104)   Outputting FastG paths to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/final_contigs.paths
+  0:10:59.657    81M / 1092M INFO    General                 (contig_output_stage.cpp   :  98)   Outputting contigs to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/scaffolds.fasta
+  0:10:59.677    81M / 1092M INFO    General                 (contig_output_stage.cpp   : 104)   Outputting FastG paths to /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/scaffolds.paths
+  0:10:59.681    81M / 1092M INFO    General                 (contig_output_stage.cpp   : 111)   Populating GFA with scaffold paths
+  0:10:59.691    76M / 1092M INFO    General                 (pipeline.cpp              : 287)   SPAdes finished
+  0:10:59.729     1M / 1092M INFO    General                 (main.cpp                  : 136)   Assembling time: 0 hours 10 minutes 59 seconds
+
+===== K21 finished. 
+
+
+===== Copy files started. 
+
+
+== Running: /usr/bin/python3 /usr/share/spades/spades_pipeline/scripts/copy_files.py /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/before_rr.fasta /content/genome_work/assembly/EC_SPAdes_k21_50X/before_rr.fasta /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/assembly_graph_after_simplification.gfa /content/genome_work/assembly/EC_SPAdes_k21_50X/assembly_graph_after_simplification.gfa /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/final_contigs.fasta /content/genome_work/assembly/EC_SPAdes_k21_50X/contigs.fasta /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/first_pe_contigs.fasta /content/genome_work/assembly/EC_SPAdes_k21_50X/first_pe_contigs.fasta /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/strain_graph.gfa /content/genome_work/assembly/EC_SPAdes_k21_50X/strain_graph.gfa /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/scaffolds.fasta /content/genome_work/assembly/EC_SPAdes_k21_50X/scaffolds.fasta /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/scaffolds.paths /content/genome_work/assembly/EC_SPAdes_k21_50X/scaffolds.paths /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/assembly_graph_with_scaffolds.gfa /content/genome_work/assembly/EC_SPAdes_k21_50X/assembly_graph_with_scaffolds.gfa /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/assembly_graph.fastg /content/genome_work/assembly/EC_SPAdes_k21_50X/assembly_graph.fastg /content/genome_work/assembly/EC_SPAdes_k21_50X/K21/final_contigs.paths /content/genome_work/assembly/EC_SPAdes_k21_50X/contigs.paths
+
+
+===== Copy files finished. 
+
+
+===== Assembling finished. 
+
+
+===== Breaking scaffolds started. 
+
+
+== Running: /usr/bin/python3 /usr/share/spades/spades_pipeline/scripts/breaking_scaffolds_script.py --result_scaffolds_filename /content/genome_work/assembly/EC_SPAdes_k21_50X/scaffolds.fasta --misc_dir /content/genome_work/assembly/EC_SPAdes_k21_50X/misc --threshold_for_breaking_scaffolds 3
+
+
+===== Breaking scaffolds finished. 
+
+
+===== Terminate started. 
+
+
+===== Terminate finished. 
+
+ * Corrected reads are in /content/genome_work/assembly/EC_SPAdes_k21_50X/corrected/
+ * Assembled contigs are in /content/genome_work/assembly/EC_SPAdes_k21_50X/contigs.fasta
+ * Assembled scaffolds are in /content/genome_work/assembly/EC_SPAdes_k21_50X/scaffolds.fasta
+ * Paths in the assembly graph corresponding to the contigs are in /content/genome_work/assembly/EC_SPAdes_k21_50X/contigs.paths
+ * Paths in the assembly graph corresponding to the scaffolds are in /content/genome_work/assembly/EC_SPAdes_k21_50X/scaffolds.paths
+ * Assembly graph is in /content/genome_work/assembly/EC_SPAdes_k21_50X/assembly_graph.fastg
+ * Assembly graph in GFA format is in /content/genome_work/assembly/EC_SPAdes_k21_50X/assembly_graph_with_scaffolds.gfa
+
+======= SPAdes pipeline finished.
+
+SPAdes log can be found here: /content/genome_work/assembly/EC_SPAdes_k21_50X/spades.log
+
+Thank you for using SPAdes!

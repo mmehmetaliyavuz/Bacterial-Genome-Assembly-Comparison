@@ -1,0 +1,5 @@
+Species,SRA Run,Estimated genome size (bp),Target coverage,Actual estimated coverage,Baseline assemblies,Single k-mer assemblies,Completed assemblies
+Bacillus subtilis 168,SRR40739220,4200000,50,49.9248,4,4,8
+Escherichia coli K-12 MG1655,SRR40833085,4600000,50,49.952817,4,4,8
+Corynebacterium glutamicum ATCC 13032-derived C1* evo3,ERR13191073,3300000,50,49.927408,4,4,8
+Lactococcus cremoris MG1363,SRR13038022,2500000,50,49.930124,4,4,8
